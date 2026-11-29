@@ -1,0 +1,6 @@
+mss>=10.0.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+pillow>=11.0.0
+pydirectinput>=1.0.4
+winocr>=0.0.15
